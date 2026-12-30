@@ -11,6 +11,8 @@
 
 ### Super Mini 快速开始
 
+想直接刷入固件，可从 [v1.0.7 Release](https://github.com/setsun028/ESP32-S3-Mini-AirPrint-Brother-HL-2260/releases/tag/v1.0.7) 选对应的镜像，按 [接线、刷机和配网说明](docs/flash-v1.0.7.md) 操作。以下步骤适用于自行编译。
+
 1. 安装 [PlatformIO Core](https://docs.platformio.org/en/latest/core/installation/index.html) 和 Node.js 22.12 或更新的 LTS 版本。把 `.env.example` 复制为 `.env`，填写自己的配网热点名、至少 8 字符的热点密码、主机名及打印机显示名。在这两个构建环境中，`WIFI_SSID` 和 `WIFI_PASSWORD` 是配网热点设置。
 2. 把板子用 USB 数据线接电脑。执行 `pio run -e supermini-xp58ts-test -t upload`。测试 Brother 时把环境改为 `supermini-hl2260-test`。若有必要，按住 BOOT 并点 RESET 进入下载模式。
 3. 将打印机接到板子的 USB Host/OTG 端。板子通过稳定的 5 V 电源供电，打印机使用自己的电源。相关 VBUS 接线见 [Super Mini 说明](#esp32-s3-super-mini)。
