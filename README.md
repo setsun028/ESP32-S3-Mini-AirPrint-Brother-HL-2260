@@ -1,4 +1,4 @@
-# HL-2260 AirPrint · ESP32-S3 USB 打印服务器
+# ESP32-S3-Mini-AirPrint(Brother HL-2260)
 
 基于 [ngxson/esp32-usb-to-airprint](https://github.com/ngxson/esp32-usb-to-airprint) 的 Super Mini 版本。通过 Wi-Fi 把 USB 打印机提供给 iPhone、iPad、Mac 和支持 IPP 的安卓系统打印服务。
 
